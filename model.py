@@ -82,3 +82,5 @@ parser = StrOutputParser()
 main_chain = parallel_chain|prompt|model|parser
 ans = main_chain.invoke("generate the summary of this video")
 print(ans)
+
+print("this project is completed and now just make a frontend for this using streamlit")
